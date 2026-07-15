@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelWorld – Explore the World</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <i class="fas fa-globe-americas"></i>
+      Travel<span>World</span>
+    </a>
+
+    <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="packages.html"><i class="fas fa-suitcase-rolling"></i> Packages</a></li>
+      <li><a href="destinations.html"><i class="fas fa-map-marker-alt"></i> Destinations</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+      <li><a href="login.html" class="btn-login"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+      <li><a href="signup.html" class="btn-signup"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+
+    <!-- 3×3 Background Grid -->
+    <div class="hero-bg" id="heroBg">
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+      <div class="tile"><div class="tile-img current"></div></div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i>
+        #1 Rated Travel Agency 2024
+      </div>
+      <h1>Explore the <span>World</span><br>Your Way</h1>
+      <p>Discover breathtaking destinations, handpicked packages, and unforgettable experiences crafted just for you.</p>
+      <div class="hero-buttons">
+        <a href="packages.html" class="btn btn-secondary">
+          <i class="fas fa-suitcase-rolling"></i> Explore Packages
+        </a>
+        <a href="contact.html" class="btn btn-outline">
+          <i class="fas fa-phone-alt"></i> Book Now
+        </a>
+      </div>
+    </div>
+
+    <!-- Scene dots -->
+    <div class="hero-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-indicator">
+      <span>Scroll down</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===================== SEARCH BOX ===================== -->
+  <section class="search-section">
+    <div class="container">
+      <div class="search-box">
+        <div class="search-field">
+          <label><i class="fas fa-map-marker-alt"></i> Destination</label>
+          <input type="text" placeholder="Where do you want to go?" />
+        </div>
+        <div class="search-field">
+          <label><i class="fas fa-calendar-alt"></i> Check-in</label>
+          <input type="date" id="checkin" />
+        </div>
+        <div class="search-field">
+          <label><i class="fas fa-calendar-check"></i> Check-out</label>
+          <input type="date" id="checkout" />
+        </div>
+        <div class="search-field">
+          <label><i class="fas fa-users"></i> Travelers</label>
+          <select>
+            <option>1 Traveler</option>
+            <option>2 Travelers</option>
+            <option>3 Travelers</option>
+            <option>4+ Travelers</option>
+          </select>
+        </div>
+        <button class="search-btn"><i class="fas fa-search"></i> Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3 data-target="15000" data-suffix="+">0</h3>
+          <p>Happy Travelers</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-target="120" data-suffix="+">0</h3>
+          <p>Destinations</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-target="350" data-suffix="+">0</h3>
+          <p>Tour Packages</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-target="10" data-suffix=" yrs">0</h3>
+          <p>Years of Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POPULAR PACKAGES ===================== -->
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge"><i class="fas fa-fire"></i> Hot Deals</span>
+        <h2>Popular Packages</h2>
+        <p>Handpicked tour packages that offer the best value, adventure, and relaxation for every type of traveler.</p>
+      </div>
+
+      <div class="packages-grid">
+
+        <!-- Card 1 -->
+        <div class="package-card">
+          <div class="package-img">
+            <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80')"></div>
+            <span class="pkg-badge">Best Seller</span>
+            <div class="pkg-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="package-info">
+            <h3>Swiss Alps Explorer</h3>
+            <div class="pkg-meta">
+              <span><i class="fas fa-clock"></i> 7 Days / 6 Nights</span>
+              <span><i class="fas fa-map-marker-alt"></i> Switzerland</span>
+            </div>
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <strong>4.9</strong>
+              <span class="count">(284 reviews)</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span>Starting from</span>
+                <strong>$1,299</strong>
+              </div>
+              <button class="pkg-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="package-card">
+          <div class="package-img">
+            <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&q=80')"></div>
+            <span class="pkg-badge" style="background:var(--primary)">Luxury</span>
+            <div class="pkg-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="package-info">
+            <h3>Maldives Paradise</h3>
+            <div class="pkg-meta">
+              <span><i class="fas fa-clock"></i> 5 Days / 4 Nights</span>
+              <span><i class="fas fa-map-marker-alt"></i> Maldives</span>
+            </div>
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <strong>5.0</strong>
+              <span class="count">(512 reviews)</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span>Starting from</span>
+                <strong>$2,499</strong>
+              </div>
+              <button class="pkg-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="package-card">
+          <div class="package-img">
+            <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80')"></div>
+            <span class="pkg-badge" style="background:var(--accent);color:#333">Adventure</span>
+            <div class="pkg-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="package-info">
+            <h3>Bali Cultural Journey</h3>
+            <div class="pkg-meta">
+              <span><i class="fas fa-clock"></i> 9 Days / 8 Nights</span>
+              <span><i class="fas fa-map-marker-alt"></i> Bali, Indonesia</span>
+            </div>
+            <div class="pkg-rating">
+              <span class="stars">★★★★½</span>
+              <strong>4.7</strong>
+              <span class="count">(198 reviews)</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span>Starting from</span>
+                <strong>$999</strong>
+              </div>
+              <button class="pkg-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="package-card">
+          <div class="package-img">
+            <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1548813395-e5ddada21b41?w=600&q=80')"></div>
+            <span class="pkg-badge" style="background:#a29bfe">Trending</span>
+            <div class="pkg-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="package-info">
+            <h3>Dubai City of Dreams</h3>
+            <div class="pkg-meta">
+              <span><i class="fas fa-clock"></i> 6 Days / 5 Nights</span>
+              <span><i class="fas fa-map-marker-alt"></i> Dubai, UAE</span>
+            </div>
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <strong>4.8</strong>
+              <span class="count">(367 reviews)</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span>Starting from</span>
+                <strong>$1,699</strong>
+              </div>
+              <button class="pkg-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="package-card">
+          <div class="package-img">
+            <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80')"></div>
+            <span class="pkg-badge">Romantic</span>
+            <div class="pkg-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="package-info">
+            <h3>Paris – City of Love</h3>
+            <div class="pkg-meta">
+              <span><i class="fas fa-clock"></i> 5 Days / 4 Nights</span>
+              <span><i class="fas fa-map-marker-alt"></i> Paris, France</span>
+            </div>
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <strong>4.9</strong>
+              <span class="count">(441 reviews)</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span>Starting from</span>
+                <strong>$1,399</strong>
+              </div>
+              <button class="pkg-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="package-card">
+          <div class="package-img">
+            <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80')"></div>
+            <span class="pkg-badge" style="background:var(--secondary)">Top Pick</span>
+            <div class="pkg-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="package-info">
+            <h3>Santorini Sunsets</h3>
+            <div class="pkg-meta">
+              <span><i class="fas fa-clock"></i> 7 Days / 6 Nights</span>
+              <span><i class="fas fa-map-marker-alt"></i> Santorini, Greece</span>
+            </div>
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <strong>5.0</strong>
+              <span class="count">(289 reviews)</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span>Starting from</span>
+                <strong>$1,849</strong>
+              </div>
+              <button class="pkg-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /packages-grid -->
+
+      <div class="view-all-wrap">
+        <a href="packages.html" class="btn btn-primary">
+          <i class="fas fa-th-large"></i> View All Packages
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY CHOOSE US ===================== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge"><i class="fas fa-thumbs-up"></i> Why Us</span>
+        <h2>Why Choose TravelWorld?</h2>
+        <p>We make every journey memorable with unmatched service, transparent pricing, and expert support.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon icon-blue"><i class="fas fa-tag"></i></div>
+          <h3>Best Price Guarantee</h3>
+          <p>Find a lower price and we'll match it — no questions asked. Your dream trip at the best possible price.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-green"><i class="fas fa-shield-alt"></i></div>
+          <h3>Secure Booking</h3>
+          <p>Your payments and personal data are protected with bank-grade 256-bit SSL encryption.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-orange"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Our dedicated travel experts are available around the clock to assist you wherever you are in the world.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-purple"><i class="fas fa-user-tie"></i></div>
+          <h3>Expert Local Guides</h3>
+          <p>Explore each destination with knowledgeable, certified local guides who bring the culture to life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POPULAR DESTINATIONS ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge"><i class="fas fa-globe"></i> Destinations</span>
+        <h2>Popular Destinations</h2>
+        <p>From snowy peaks to tropical beaches — choose your next adventure from our top destinations.</p>
+      </div>
+      <div class="destinations-grid">
+        <div class="dest-card large">
+          <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=700&q=80')"></div>
+          <div class="dest-overlay">
+            <div class="dest-info">
+              <h3>Maldives</h3>
+              <span><i class="fas fa-suitcase-rolling"></i> 24 Packages</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <div class="dest-info">
+              <h3>Paris, France</h3>
+              <span><i class="fas fa-suitcase-rolling"></i> 18 Packages</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1548813395-e5ddada21b41?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <div class="dest-info">
+              <h3>Dubai, UAE</h3>
+              <span><i class="fas fa-suitcase-rolling"></i> 21 Packages</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <div class="dest-info">
+              <h3>Bali, Indonesia</h3>
+              <span><i class="fas fa-suitcase-rolling"></i> 16 Packages</span>
+            </div>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80')"></div>
+          <div class="dest-overlay">
+            <div class="dest-info">
+              <h3>Santorini, Greece</h3>
+              <span><i class="fas fa-suitcase-rolling"></i> 14 Packages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="view-all-wrap">
+        <a href="destinations.html" class="btn btn-primary">
+          <i class="fas fa-map-marked-alt"></i> View All Destinations
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge"><i class="fas fa-comment-dots"></i> Testimonials</span>
+        <h2>What Our Travelers Say</h2>
+        <p>Real stories from real travelers who explored the world with TravelWorld.</p>
+      </div>
+      <div class="testimonial-slider">
+        <div class="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-item">
+              <div class="testimonial-stars stars">★★★★★</div>
+              <p class="testimonial-text">"The Switzerland package was absolutely breathtaking! Every detail was perfectly planned. Our guide was knowledgeable and friendly. Will definitely book again!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image:url('https://randomuser.me/api/portraits/women/44.jpg')"></div>
+                <div class="author-info">
+                  <h4>Sarah Johnson</h4>
+                  <span>Swiss Alps Explorer</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="testimonial-stars stars">★★★★★</div>
+              <p class="testimonial-text">"Maldives was a dream come true. The overwater bungalow, the crystal clear water — I can't believe I almost didn't go. TravelWorld made it so easy!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image:url('https://randomuser.me/api/portraits/men/32.jpg')"></div>
+                <div class="author-info">
+                  <h4>David Chen</h4>
+                  <span>Maldives Paradise</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="testimonial-stars stars">★★★★★</div>
+              <p class="testimonial-text">"Paris with TravelWorld was magical. The Eiffel Tower dinner, the Seine cruise — every moment was perfect. Best trip of my life so far!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image:url('https://randomuser.me/api/portraits/women/65.jpg')"></div>
+                <div class="author-info">
+                  <h4>Emily Watson</h4>
+                  <span>Paris City of Love</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-item">
+              <div class="testimonial-stars stars">★★★★★</div>
+              <p class="testimonial-text">"Bali was everything I hoped for and more. The culture, temples, food — our guide made every experience authentic and special. Highly recommend!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image:url('https://randomuser.me/api/portraits/men/78.jpg')"></div>
+                <div class="author-info">
+                  <h4>Marco Rossi</h4>
+                  <span>Bali Cultural Journey</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="testimonial-stars stars">★★★★½</div>
+              <p class="testimonial-text">"The Dubai package was out of this world. Burj Khalifa, desert safari, luxury shopping — all seamlessly organized. Customer service was top-notch."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image:url('https://randomuser.me/api/portraits/women/29.jpg')"></div>
+                <div class="author-info">
+                  <h4>Priya Sharma</h4>
+                  <span>Dubai City of Dreams</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="testimonial-stars stars">★★★★★</div>
+              <p class="testimonial-text">"Santorini stole my heart. The blue domes at sunset, the local wine, the caldera views — TravelWorld turned my bucket list dream into reality."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image:url('https://randomuser.me/api/portraits/men/55.jpg')"></div>
+                <div class="author-info">
+                  <h4>James Miller</h4>
+                  <span>Santorini Sunsets</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div><!-- /track -->
+      </div><!-- /slider -->
+      <div class="slider-controls">
+        <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots-t">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+        </div>
+        <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready for Your Next Adventure?</h2>
+      <p>Join thousands of happy travelers. Book your dream trip today with confidence and ease.</p>
+      <div class="cta-buttons">
+        <a href="packages.html" class="btn btn-outline">
+          <i class="fas fa-suitcase-rolling"></i> Browse Packages
+        </a>
+        <a href="contact.html" class="btn" style="background:var(--secondary);color:#fff;">
+          <i class="fas fa-phone-alt"></i> Talk to an Expert
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <i class="fas fa-globe-americas"></i>
+            Travel<span>World</span>
+          </a>
+          <p>Your trusted travel partner since 2014. We create extraordinary journeys tailored to your dreams, budget, and spirit of adventure.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="packages.html"><i class="fas fa-chevron-right"></i> Packages</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Top Destinations</h4>
+          <ul>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Switzerland</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Maldives</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Bali</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Dubai</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Santorini</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>123 Explorer Street,<br>New York, NY 10001</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>+1 (800) 123-4567</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>hello@travelworld.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Fri: 9am – 6pm EST</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 TravelWorld. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span></span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

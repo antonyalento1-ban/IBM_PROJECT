@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – TravelWorld</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="nav-logo"><i class="fas fa-globe-americas"></i>Travel<span>World</span></a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="packages.html"><i class="fas fa-suitcase-rolling"></i> Packages</a></li>
+      <li><a href="destinations.html"><i class="fas fa-map-marker-alt"></i> Destinations</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+      <li><a href="login.html" class="btn-login"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+      <li><a href="signup.html" class="btn-signup"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-content">
+      <h1><i class="fas fa-envelope-open-text" style="color:var(--secondary)"></i> Contact Us</h1>
+      <p>Have a question or ready to book? We'd love to hear from you.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Contact</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left: Info -->
+        <div class="contact-info">
+          <h3>Let's Plan Your Dream Trip</h3>
+          <p>Whether you have a specific destination in mind or need help choosing, our travel experts are ready to create the perfect experience for you.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text">
+              <h4>Our Office</h4>
+              <p>123 Explorer Street, New York, NY 10001, USA</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-item-text">
+              <h4>Phone Number</h4>
+              <p>+1 (800) 123-4567<br>+1 (800) 765-4321</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">
+              <h4>Email Address</h4>
+              <p>hello@travelworld.com<br>support@travelworld.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-item-text">
+              <h4>Working Hours</h4>
+              <p>Monday – Friday: 9am – 6pm EST<br>Saturday: 10am – 4pm EST</p>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div style="margin-top:2rem">
+            <h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.75rem;color:var(--dark)">Follow Us</h4>
+            <div class="social-links" style="display:flex;gap:0.75rem">
+              <a href="#" style="width:40px;height:40px;border-radius:50%;background:rgba(26,115,232,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:0.95rem;transition:all .3s">
+                <i class="fab fa-facebook-f"></i></a>
+              <a href="#" style="width:40px;height:40px;border-radius:50%;background:rgba(26,115,232,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:0.95rem;transition:all .3s">
+                <i class="fab fa-instagram"></i></a>
+              <a href="#" style="width:40px;height:40px;border-radius:50%;background:rgba(26,115,232,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:0.95rem;transition:all .3s">
+                <i class="fab fa-twitter"></i></a>
+              <a href="#" style="width:40px;height:40px;border-radius:50%;background:rgba(26,115,232,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:0.95rem;transition:all .3s">
+                <i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" placeholder="john@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+1 (555) 000-0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" required>
+                <option value="">Select a topic</option>
+                <option>Package Inquiry</option>
+                <option>Custom Trip Planning</option>
+                <option>Booking Support</option>
+                <option>Payment & Billing</option>
+                <option>General Question</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" placeholder="Tell us about your dream destination, travel dates, group size, and any special requests..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP PLACEHOLDER -->
+  <div style="background:var(--light);padding:0 0 4rem">
+    <div class="container">
+      <div style="background:linear-gradient(135deg,#1a1a2e,#0f3460);border-radius:var(--radius);height:320px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);font-size:1rem;gap:0.75rem;box-shadow:var(--shadow)">
+        <i class="fas fa-map-marked-alt" style="font-size:2rem;color:var(--secondary)"></i>
+        <div>
+          <p style="font-size:1.1rem;font-weight:700;color:#fff">Find Us on the Map</p>
+          <p>123 Explorer Street, New York, NY 10001</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><i class="fas fa-globe-americas"></i>Travel<span>World</span></a>
+          <p>Your trusted travel partner since 2014.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="packages.html"><i class="fas fa-chevron-right"></i> Packages</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Top Destinations</h4>
+          <ul>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Switzerland</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Maldives</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Bali</a></li>
+            <li><a href="destinations.html"><i class="fas fa-chevron-right"></i> Dubai</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>+1 (800) 123-4567</span></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>hello@travelworld.com</span></div>
+          <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Fri: 9am – 6pm</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 TravelWorld. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a><a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span></span></div>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up – TravelWorld</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <style>
+    body { overflow-x: hidden; }
+    .auth-page {
+      background-image: url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1400&q=85');
+      align-items: flex-start;
+      padding: 2rem 1rem;
+    }
+    .auth-card { max-width: 520px; }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Navbar -->
+  <nav class="navbar" id="navbar" style="background:transparent">
+    <a href="index.html" class="nav-logo">
+      <i class="fas fa-globe-americas"></i>Travel<span>World</span>
+    </a>
+    <ul class="nav-links" style="gap:1rem">
+      <li><a href="index.html" style="color:rgba(255,255,255,.8);font-size:.9rem"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="login.html" class="btn-login" style="color:#fff;border:1.5px solid rgba(255,255,255,.5);padding:.45rem 1.1rem;border-radius:50px;font-size:.9rem"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Auth Page -->
+  <div class="auth-page" style="padding-top:100px">
+
+    <div class="auth-card">
+      <!-- Logo -->
+      <div class="auth-logo">
+        <a href="index.html" class="nav-logo">
+          <i class="fas fa-globe-americas"></i>Travel<span>World</span>
+        </a>
+        <p>Create your free account today</p>
+      </div>
+
+      <h2>Join TravelWorld</h2>
+      <p class="auth-subtitle">Start planning your dream adventures with us!</p>
+
+      <form id="signupForm" novalidate>
+        <!-- Full Name row -->
+        <div class="form-cols">
+          <div class="auth-form-group">
+            <label for="firstName">First Name</label>
+            <div class="input-wrap">
+              <i class="fas fa-user input-icon"></i>
+              <input type="text" id="firstName" placeholder="John" required />
+            </div>
+          </div>
+          <div class="auth-form-group">
+            <label for="lastName">Last Name</label>
+            <div class="input-wrap">
+              <i class="fas fa-user input-icon"></i>
+              <input type="text" id="lastName" placeholder="Doe" required />
+            </div>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="auth-form-group">
+          <label for="email">Email Address</label>
+          <div class="input-wrap">
+            <i class="fas fa-envelope input-icon"></i>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="auth-form-group">
+          <label for="phone">Phone Number</label>
+          <div class="input-wrap">
+            <i class="fas fa-phone input-icon"></i>
+            <input type="tel" id="phone" placeholder="+1 (555) 000-0000" />
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="auth-form-group">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <i class="fas fa-lock input-icon"></i>
+            <input type="password" id="password" placeholder="Create a strong password" required />
+            <i class="fas fa-eye-slash toggle-pw"></i>
+          </div>
+          <!-- Strength bar -->
+          <div class="strength-bar">
+            <div class="strength-fill" style="width:0"></div>
+          </div>
+          <span class="strength-label" style="font-size:0.78rem;margin-top:4px;display:block;font-weight:600"></span>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="auth-form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="input-wrap">
+            <i class="fas fa-lock input-icon"></i>
+            <input type="password" id="confirmPassword" placeholder="Re-enter your password" required />
+            <i class="fas fa-eye-slash toggle-pw"></i>
+          </div>
+        </div>
+
+        <!-- Terms -->
+        <div style="margin-bottom:1.5rem">
+          <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-size:.88rem;color:rgba(255,255,255,.75)">
+            <input type="checkbox" required style="accent-color:var(--secondary);margin-top:3px;flex-shrink:0" />
+            I agree to the <a href="#" style="color:var(--secondary);font-weight:700;margin:0 3px">Terms of Service</a> and <a href="#" style="color:var(--secondary);font-weight:700;margin:0 3px">Privacy Policy</a>
+          </label>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="auth-btn">
+          <i class="fas fa-user-plus"></i> Create Account
+        </button>
+      </form>
+
+      <div class="auth-divider">or sign up with</div>
+
+      <div style="display:flex;gap:.75rem;margin-bottom:1.5rem">
+        <button style="flex:1;padding:.7rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;color:#fff;font-size:.9rem;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:.3s" onmouseenter="this.style.background='rgba(255,255,255,.2)'" onmouseleave="this.style.background='rgba(255,255,255,.1)'">
+          <i class="fab fa-google" style="color:#ea4335"></i> Google
+        </button>
+        <button style="flex:1;padding:.7rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;color:#fff;font-size:.9rem;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:.3s" onmouseenter="this.style.background='rgba(255,255,255,.2)'" onmouseleave="this.style.background='rgba(255,255,255,.1)'">
+          <i class="fab fa-facebook-f" style="color:#1877f2"></i> Facebook
+        </button>
+      </div>
+
+      <p class="auth-switch">
+        Already have an account? <a href="login.html">Sign in here</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span></span></div>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

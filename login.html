@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login – TravelWorld</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <style>
+    /* Login page overrides – no footer needed, full-screen auth */
+    body { overflow-x: hidden; }
+    .auth-page {
+      background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&q=85');
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Navbar -->
+  <nav class="navbar" id="navbar" style="background:transparent">
+    <a href="index.html" class="nav-logo">
+      <i class="fas fa-globe-americas"></i>Travel<span>World</span>
+    </a>
+    <ul class="nav-links" style="gap:1rem">
+      <li><a href="index.html" style="color:rgba(255,255,255,.8);font-size:.9rem"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="signup.html" class="btn-signup" style="color:#fff;background:var(--secondary);padding:.45rem 1.1rem;border-radius:50px;font-size:.9rem"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Auth Page -->
+  <div class="auth-page">
+
+    <div class="auth-card">
+      <!-- Logo -->
+      <div class="auth-logo">
+        <a href="index.html" class="nav-logo">
+          <i class="fas fa-globe-americas"></i>Travel<span>World</span>
+        </a>
+        <p>Sign in to access your account</p>
+      </div>
+
+      <h2>Welcome Back!</h2>
+      <p class="auth-subtitle">Enter your credentials to continue your journey.</p>
+
+      <form id="loginForm" novalidate>
+        <!-- Email -->
+        <div class="auth-form-group">
+          <label for="email">Email Address</label>
+          <div class="input-wrap">
+            <i class="fas fa-envelope input-icon"></i>
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="auth-form-group">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <i class="fas fa-lock input-icon"></i>
+            <input type="password" id="password" placeholder="Enter your password" required />
+            <i class="fas fa-eye-slash toggle-pw"></i>
+          </div>
+        </div>
+
+        <!-- Remember Me / Forgot Password -->
+        <div class="auth-options">
+          <label class="remember-me">
+            <input type="checkbox" /> Remember me
+          </label>
+          <a href="#" class="forgot-link">Forgot Password?</a>
+        </div>
+
+        <!-- Login Button -->
+        <button type="submit" class="auth-btn">
+          <i class="fas fa-sign-in-alt"></i> Login
+        </button>
+
+      </form>
+
+      <div class="auth-divider">or continue with</div>
+
+      <!-- Social Login (decorative) -->
+      <div style="display:flex;gap:.75rem;margin-bottom:1.5rem">
+        <button style="flex:1;padding:.7rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;color:#fff;font-size:.9rem;cursor:pointer;transition:.3s;display:flex;align-items:center;justify-content:center;gap:8px" onmouseenter="this.style.background='rgba(255,255,255,.2)'" onmouseleave="this.style.background='rgba(255,255,255,.1)'">
+          <i class="fab fa-google" style="color:#ea4335"></i> Google
+        </button>
+        <button style="flex:1;padding:.7rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;color:#fff;font-size:.9rem;cursor:pointer;transition:.3s;display:flex;align-items:center;justify-content:center;gap:8px" onmouseenter="this.style.background='rgba(255,255,255,.2)'" onmouseleave="this.style.background='rgba(255,255,255,.1)'">
+          <i class="fab fa-facebook-f" style="color:#1877f2"></i> Facebook
+        </button>
+      </div>
+
+      <p class="auth-switch">
+        Don't have an account? <a href="signup.html">Create one free</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span></span></div>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
